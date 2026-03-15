@@ -82,6 +82,34 @@ Base URL: `http://localhost:3000`
 - Returns `204` on success
 - `404` if not found
 
+## Quick Examples
+
+### Using cURL
+
+```bash
+# Health check
+curl http://localhost:3000/health
+
+# List all products
+curl http://localhost:3000/products
+
+# Create a product
+curl -X POST http://localhost:3000/products \
+  -H "Content-Type: application/json" \
+  -d '{"name":"Keyboard","price":79.99}'
+
+# Get a product
+curl http://localhost:3000/products/1
+
+# Update a product
+curl -X PUT http://localhost:3000/products/1 \
+  -H "Content-Type: application/json" \
+  -d '{"name":"Gaming Keyboard","price":99.99}'
+
+# Delete a product
+curl -X DELETE http://localhost:3000/products/1
+```
+
 ## Testing
 
 Run all tests:
